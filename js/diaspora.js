@@ -244,7 +244,7 @@ $(function() {
             })();
             setTimeout(function() {
                 $('html, body').removeClass('loading')
-            }, 1000)
+            }, 400)
             $('#mark').parallax()
             var vibrant = new Vibrant(cover.t[0]);
             var swatches = vibrant.swatches()
@@ -280,7 +280,7 @@ $(function() {
         $('#single').css('min-height', window.innerHeight)
         setTimeout(function() {
             $('html, body').removeClass('loading')
-        }, 1000)
+        }, 400)
         window.addEventListener('popstate', function(e) {
             if (e.state) location.href = e.state.u;
         })
